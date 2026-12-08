@@ -140,6 +140,26 @@ export const PROFILE_CONFIG = {
       stack: ['C++', 'FastCGI', 'FastDFS', 'MySQL', 'Redis', 'Nginx'],
       repoUrl: 'https://github.com/yylgxy/-cloud_storage-',
     },
+    {
+      id: 'aegisnet',
+      title: 'AegisNet',
+      subtitle: 'Linux 现代 C++ TCP 服务器框架',
+      tag: 'Systems',
+      status: '开发中',
+      year: '2026',
+      accentFrom: '#a78bfa',
+      accentTo: '#38bdf8',
+      summary:
+        '以「过载与故障下行为可预测、可复现验证」为切入点的 TCP 应用层框架——先把契约写死，再按施工单逐步落地实现。',
+      highlights: [
+        '目前处于 M0 骨架阶段：契约文档、CMake/CTest 骨架、CI 与冒烟测试已经就位，src/ 下的实现自 S09 起按 53 步施工单推进',
+        '设计先行：API 契约、资源预算、状态机、错误目录、可观测性契约各定义唯一权威出处，冲突时按优先级取并修掉较低那份',
+        '每种资源都有默认值、硬上限与超限动作；慢读、RST、fd 耗尽、半包与队列饱和都配一键复现脚本',
+        '文档一致性不靠人眼：YAML 结构 / 引用 / 链接 / 用例 ID 校验 + 契约代码块 -fsyntax-only，并用变异测试证明检查器真的会红',
+        '路线为 C++20 + epoll ET + 多 Reactor、连接固定归属一个 loop、有界业务线程池；io_uring 只作可选实验后端，不宣称未验证的 QPS',
+      ],
+      stack: ['C++20', 'epoll', 'CMake', 'CTest', 'Linux'],
+    },
   ] as ProjectItem[],
   notes: [
     {
